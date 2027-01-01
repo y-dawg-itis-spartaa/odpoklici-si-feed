@@ -1,9 +1,9 @@
 {
  "version": 1,
  "schema_version": 1,
- "generated_at": "2026-12-31T14:01:55+01:00",
- "dataDate": "2026-12-31",
- "window": "2026-10-02–2026-12-31",
+ "generated_at": "2027-01-01T14:34:27+01:00",
+ "dataDate": "2027-01-01",
+ "window": "2026-10-03–2027-01-01",
  "windowDays": 90,
  "report": "live-scrape",
  "officialUrl": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/",
@@ -1086,7 +1086,7 @@
    "distributor": "",
    "riskType": "",
    "origin": "",
-   "hazard": "Obveščamo vas, da so na spletni strani JAZMP na voljo obvestila o varnostnih korektivnih ukrepih za medicinske pripomočke, ki jih je JAZMP prejela s strani proizvajalcev ali pooblaščenih predstavnikov proizvajalcev v novembru 2026. Na voljo so na naslednji Povezavi .\n\n\n\nObvestilo o varnostnih korektivnih ukrepih je pisno obvestilo proizvajalca ali pooblaščenega predstavnika proizvajalca medicinskih pripomočkov o varnostnih korektivnih ukrepih, ki jih je potrebno uvesti, da so pripomočki varni za uporabo ter da se tako zmanjšajo možnosti za nastanek zdravju škodljivih dogodkov.\n\n\n\nProizvajalec medicinskih pripomočkov ali pooblaščeni predstavnik proizvajalca mora o varnostnih korektivnih ukrepih pisno obvestiti tako JAZMP kot uporabnike medicinskih pripomočkov, pri čemer mora proizvajalec zagotoviti, da so vsi uporabniki nemudoma obveščeni.\n\n\n\nMesečni seznam obvestil o varnostnih korektivnih ukrepih morda ni popoln. Seznam vključuje obvestila, ki jih je prejela JAZMP. V primeru, da prejmete obvestilo o varnostnem korektivnem ukrepu, ki ni na mesečnem seznamu, nam prosimo to sporočite na elektronski naslov: document.getElementById(\"eeb-430085-415641\").innerHTML = decodeURIComponent…",
+   "hazard": "Obveščamo vas, da so na spletni strani JAZMP na voljo obvestila o varnostnih korektivnih ukrepih za medicinske pripomočke, ki jih je JAZMP prejela s strani proizvajalcev ali pooblaščenih predstavnikov proizvajalcev v novembru 2026. Na voljo so na naslednji Povezavi .\n\n\n\nObvestilo o varnostnih korektivnih ukrepih je pisno obvestilo proizvajalca ali pooblaščenega predstavnika proizvajalca medicinskih pripomočkov o varnostnih korektivnih ukrepih, ki jih je potrebno uvesti, da so pripomočki varni za uporabo ter da se tako zmanjšajo možnosti za nastanek zdravju škodljivih dogodkov.\n\n\n\nProizvajalec medicinskih pripomočkov ali pooblaščeni predstavnik proizvajalca mora o varnostnih korektivnih ukrepih pisno obvestiti tako JAZMP kot uporabnike medicinskih pripomočkov, pri čemer mora proizvajalec zagotoviti, da so vsi uporabniki nemudoma obveščeni.\n\n\n\nMesečni seznam obvestil o varnostnih korektivnih ukrepih morda ni popoln. Seznam vključuje obvestila, ki jih je prejela JAZMP. V primeru, da prejmete obvestilo o varnostnem korektivnem ukrepu, ki ni na mesečnem seznamu, nam prosimo to sporočite na elektronski naslov: (function() {var ml=\"cd.jmsvgle4ia0nz%p\",mi=\"49119626;7;8<>09@:=3 *protecte…",
    "action": "",
    "advice": "",
    "institution": "JAZMP",
@@ -2986,31 +2986,6 @@
    "image": "https://www.gov.si/assets/seznami/nevarni-in-neskladni-izdelki/Slika1-v36__FitWzk4MCw5ODAsImJlMTRiZmU5ZGUiXQ.png",
    "danger": "bacterial",
    "genre": "mould"
-  },
-  {
-   "id": "ananas",
-   "title": "Ananas",
-   "date": "2026-10-02",
-   "risk": "orange",
-   "cat": "food",
-   "catRaw": "Živila",
-   "sub": "Sadje",
-   "intro": "UVHVVR je preko EU RASFF sistema prejela informacijo o distribuciji ananasa v Slovenijo, v katerem je bila ugotovljena presežena mejna vrednost pesticida.",
-   "products": "",
-   "desc": "Ananas\nLot: 04/37\nDistribucija v poslovalnice med 11.9. in 15.9.2026",
-   "maker": "",
-   "supplier": "Ortopadova s.r.l.",
-   "distributor": "KEA poslovna enota SVETA ANA\nKEA poslovna enota PODČETRTEK\nKEA poslovna enota ZREČE",
-   "riskType": "",
-   "origin": "Kostarika",
-   "hazard": "Presežene vrednost pesticida imazalil.",
-   "action": "Umik.",
-   "advice": "Potrošnikom svetujemo, da živila ne zaužijejo, temveč vrnejo na mesto nakupa ali zavržejo.",
-   "institution": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "link": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/ananas/",
-   "source": "GOV.SI",
-   "danger": "chemical",
-   "genre": "pesticide"
   }
  ]
 }
